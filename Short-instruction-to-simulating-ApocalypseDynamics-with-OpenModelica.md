@@ -1,4 +1,5 @@
-Very short instruction to simulating World3 with OpenModelica
+Very short instruction to simulating World3 with OpenModelica.
+
 The best reference to World3 is the very well written and very easy to read book: "Limits to Growth: The 30‐Year Update".Meadows Donella, Jorgen Randers and Denis Meadows.  368p. Chelsea Green, 2004, e.g. available at Amazon.
 
 Visit www.openmodelica.org  to download the Linux version with system dynamics:
@@ -26,7 +27,7 @@ from Scenario1, Scenario2, Scenario3.
 
 ![Scenario1, Scenario2, Scenario3](https://lh3.googleusercontent.com/GgD9-oGZZAHec0dcB3Ui1MercWs9d77NMbBoso6Hq42AaSz7yazHPxKV9uUUDN2BgnNmnUImlPf-D3gybCgwo6bZpzCcqHH83hVHY1IgEkI6zd3KbFtW1Db1BgMrBesnoesG4djuyod_OCaWX5DQu0Gc6cEGHFyyayb2nvqVG5FyxbKSVppQF1UYTLZnHs-M284eJ3DfxWDaw7dilS9fJsmVjviZG8ZYboqfcnO8cTIh8A6VDyUzoWFUsrcob7PXSufaVhco0qEjsuHEbKsILyrpoSLYe4qcmORyFtvlgkLnqKVLGD3cokxgQZ6h-yOUvpu2jZ6GpjtQC0WxBmxSGREiiABssmzLAOPQBSUvldEuWWNPxYHwXILW_t86ZEqDfD5xXnymxRRqMM9RibAboTRkmNbnabzbHzoKxl_eVvNcPFF5m1V-HObTZSL6oCT1p5S3f8mtdetxGpEFpfOXPtd2YSNwSKiWBqFKGFNPZGLeSZIPtloJs85MkScszeBC4bxXUxJ6-qc_zUjEUp2op6i33wyGNPFbNWb7OnLsOwIKasld-HCyyzybGC_9LasGnhyHz7jvDgolSvRY_SDu13eY4Yq0Q2fHipwgWGRc9ID2Ue-JkTIcdWMEWOuAe_l4tDvboQP0W3CumFk7i9O2subWTY28GRX8G8HsPm9G0oGUDxHnLmmp77kuHlzFXuRLV6W94Vgtv5uY_KaDMCDclTBmZdUkpRBq_vJELeYIz2kpSQ76=w1055-h660-no)
 
-This plot is from from Scenario2, Scenario3, and Scenario6. The last one (green) is the only of these without collapse.
+This plot is from from Scenario2, Scenario3, and Scenario6. The green one ("green growth") was the only sustainable-one as of 2004, that is to say without collapse at that time.
 
 ![Previous sustainable scenario](https://lh3.googleusercontent.com/uTHGxPRWP6rfeiEr2XdO0vQ6b7Las47OzcF0KOUEYHtDRi_yIfwOigHRzITAlhIzcbRhGa9jkz4j6D_HSu9pbtD8OjXVkFNlx6KEkeS51cmvT8KZsjH_GETCGazP3egReafa4ov_dKyz8Q4NRnJHgrSBfOs5pGws4CSf3R4cyWDpre9aM_Bv0jAOgPjn7DVdvFwQ6eiNK9p5rlYCleqIpO9a1Se1WU48ZOG8UagzhDRfYmuBQUPRRYo0XQrZsbu9Ng5-yExaialsGbM2ytb8xKXcHGXqGzTga8YOdfGr0dzX0ur4IQXWtF988QI3EAgQR1SfdCRamzA4LlDYUFGVjTNdkfLxvb8Da1k7WMRDpUBeD1GFy1JOyBLDcyc3swqf2SUPKg3AG9JHjBPOYHMaL69A7Iuo-vOlGgDDNW6fhzcO30CneUA4jVEKcGLZgqJhMTxuYlKiNGKGRMTv7sXDionbQ3yUQCPCAXSCOUxxClar2PfyRXveQqMNRMTGH9wsSVComxZqdcoFO38SxqS8lWliZc8PqybVhK-t5_jZ37Ux8pQWJu9nk_kJL9hx7QG75IShjpB7i-GoD5LYYjnqvvKVLa1xVomg20QM6INZPpl4SYP1aM0ay0yt82EImYw-5IbeMj3Rj6KlqLewdafS3c-EXeQd9OYideKUPEXxm-p-8_49UW-i5UFRiCg-YVaBnaaViK9oxn68t046l0ik5oFzYxAUG2oV9t5V1qcfSKYG8F4u=w647-h403-no)
 
