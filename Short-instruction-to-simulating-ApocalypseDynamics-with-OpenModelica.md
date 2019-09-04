@@ -1,9 +1,7 @@
-2013‐10‐23,  Peter Fritzson.
-
 Very short instruction to simulating World3 with OpenModelica
-The best reference to World3 is the very well written and very easy to read book: Meadows Donella, Jorgen Randers,
-and Denis Meadows. Limits to Growth: The 30‐Year Update. 368p. Chelsea Green, 2004, e.g. available at Amazon.
-Visit www.openmodelica.org  to download the Windows version with system dynamics:
+The best reference to World3 is the very well written and very easy to read book: "Limits to Growth: The 30‐Year Update".Meadows Donella, Jorgen Randers and Denis Meadows.  368p. Chelsea Green, 2004, e.g. available at Amazon.
+
+Visit www.openmodelica.org  to download the Linux version with system dynamics:
 
 ![OpenModelica](https://lh3.googleusercontent.com/qgRAdoiAslHM9vSXhwXw6dBhTXlQCQe4bDh9VRiqqoUpRONI9AEIh-LWoYIUFQ6nBDIZAtYq0SBMXE0qHKMJN9gtgIjhNE-7fSs-60oJ9nhbTlPqZ52jVLAqCvefpd5volgeWzTxQMR0-tSlRJZzz1crSTq4axiLZtCmT4lFJj-Z6OxUEABPWisWjlnZrGvpPph88P7N1D4LixE74aycprfnGXLB7zdtxNIC0XCGvftfl4cRhKqN8POQlAmSfIBH1nkMrTTLscbb53ul6OzwV4oFEEtoTKfNUZ03a7REtqX15TAeAKWN6bjoY-ciiPZCVxiaEX-e5df-rWod06Q1EULakwB09cEiRUxPtioYb45V4uqpKiQ2Ndl1krjXrJauXvHjf0g2ipkEUOpD5fIh6xfm4qe5Mdp5eAMsfaj6WOKZeRLRE3rqG471D9vd-jd4oJsjeDcsw3G6cH0ylygX9emFYCKo9FMf0f5ScE-tQDS-QylrET0Zp0xyPktEKwkIb3eIkKdGoxn0NTrKDbkA60AtnyoNnaecMUwWdYKferhmmqzh3Q0eO_p-7WhDgOF47N-5eKeZd7_yKHE97n0HosQzrQgVN9D4D-pNAOvEyQvvyb_BCAeNFrnhOspxnvm27SZdUc0SO1gsrj6rY06TjOysodRdBiEKVABQ1IwQ0OvuwNzcyZNI1vkwl3CeHEatxZWRpTZt7QVa1TxG9NFPJqHIWDigo7HSIxtVXtuF5h1EzTiO=w695-h508-no)
 
@@ -31,3 +29,5 @@ from Scenario1, Scenario2, Scenario3.
 This plot is from from Scenario2, Scenario3, and Scenario6. The last one (green) is the only of these without collapse.
 
 ![Previous sustainable scenario](https://lh3.googleusercontent.com/uTHGxPRWP6rfeiEr2XdO0vQ6b7Las47OzcF0KOUEYHtDRi_yIfwOigHRzITAlhIzcbRhGa9jkz4j6D_HSu9pbtD8OjXVkFNlx6KEkeS51cmvT8KZsjH_GETCGazP3egReafa4ov_dKyz8Q4NRnJHgrSBfOs5pGws4CSf3R4cyWDpre9aM_Bv0jAOgPjn7DVdvFwQ6eiNK9p5rlYCleqIpO9a1Se1WU48ZOG8UagzhDRfYmuBQUPRRYo0XQrZsbu9Ng5-yExaialsGbM2ytb8xKXcHGXqGzTga8YOdfGr0dzX0ur4IQXWtF988QI3EAgQR1SfdCRamzA4LlDYUFGVjTNdkfLxvb8Da1k7WMRDpUBeD1GFy1JOyBLDcyc3swqf2SUPKg3AG9JHjBPOYHMaL69A7Iuo-vOlGgDDNW6fhzcO30CneUA4jVEKcGLZgqJhMTxuYlKiNGKGRMTv7sXDionbQ3yUQCPCAXSCOUxxClar2PfyRXveQqMNRMTGH9wsSVComxZqdcoFO38SxqS8lWliZc8PqybVhK-t5_jZ37Ux8pQWJu9nk_kJL9hx7QG75IShjpB7i-GoD5LYYjnqvvKVLa1xVomg20QM6INZPpl4SYP1aM0ay0yt82EImYw-5IbeMj3Rj6KlqLewdafS3c-EXeQd9OYideKUPEXxm-p-8_49UW-i5UFRiCg-YVaBnaaViK9oxn68t046l0ik5oFzYxAUG2oV9t5V1qcfSKYG8F4u=w647-h403-no)
+
+2013‐10‐23,  Peter Fritzson.
