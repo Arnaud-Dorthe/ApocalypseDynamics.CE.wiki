@@ -1,4 +1,4 @@
-Very short instruction to simulating World3 with OpenModelica.
+Short introduction to simulating ApocalypseDynamics with OpenModelica.
 
 The best reference to World3 is the very well written and very easy to read book: "Limits to Growth: The 30‐Year Update".Meadows Donella, Jorgen Randers and Denis Meadows.  368p. Chelsea Green, 2004, e.g. available at Amazon.
 
