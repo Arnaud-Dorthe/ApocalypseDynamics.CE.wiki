@@ -11,15 +11,6 @@ The ApocalypseDynamics library permits users to model a sustainable future accor
 The ApocalypseDynamics library will benefit of the collaborative development of new features and back-tests of the models.
 
 The documentation is included in the source code package.
-
-### Current release
-* Download [SystemDynamics v2.1 (2013-10-16)](../../archive/v2.1.zip)
-  * `SystemDynamics 2.1` is based on SystemDynamics Version 2.0 that was developed by Prof. Cellier and his students, and has been primarily updated in order for it to work with MSL 3.2.1. The diagrams have been corrected from the old graphical definitions and some icons have been added.
-* [Version v2.0 (2007-09-13)](../../archive/v2.0.zip)
-  * `SystemDynamics 2.0` constitutes a completely reworked release of the SystemDynamics library. This version is based in part on Version 1.0, and in part on a different and independently created version of a System Dynamics library for Dymola/Modelica, a version that had been developed by Prof. Cellier and his students at the University of Arizona, and had been around in a much reduced form since 2001.
-* Version v1.0 (2002-04-09)
-  * `SystemDynamics 1.0` constituted the first official release of the SystemDynamics library. That version was created by Stefan Fabricius in 2002, at a time when Stefan worked as a Ph.D. student at ETH Zurich.
-
 ### Roadmap
 * `ApocalypseDynamics 2020` will be based on SystemDynamics Version 2.1. It will be primarily updated with the latest 2010s data regarding demography, natural resources stocks, food supply, industrial production, economic development, pollution.
 * `ApocalypseDynamics 2021` will be based on ApocalypseDynamics version 2020. It will be primarily updated in order to update the "world 2020" model with a new set of data regarding energy production, fossil fuel stocks, renewable energies supply
@@ -29,6 +20,14 @@ The documentation is included in the source code package.
 * `ApocalypseDynamics 2025` will be based on ApocalypseDynamics version 2024. It will be primarily updated in order to update the "world 2024" model taking into account the Sustainable Development Goals' target scenariis from the United Nations organization.
 * `ApocalypseDynamics 2026` will be based on ApocalypseDynamics version 2025. It will be primarily updated in order to update the "world 2025" model with a new scenario. This is the optimal scenario for a sustainable future. This is the ultimate scenario before World War III.
 * `ApocalypseDynamics 2027` will be based on ApocalypseDynamics version 2026. It will be primarily updated in order to split the "world 2026" model on a country basis.
+
+### Previous releases
+* [SystemDynamics v2.1 (2013-10-16)](../../archive/v2.1.zip)
+  * `SystemDynamics 2.1` is based on SystemDynamics Version 2.0 that was developed by Prof. Cellier and his students, and has been primarily updated in order for it to work with MSL 3.2.1. The diagrams have been corrected from the old graphical definitions and some icons have been added.
+* [Version v2.0 (2007-09-13)](../../archive/v2.0.zip)
+  * `SystemDynamics 2.0` constitutes a completely reworked release of the SystemDynamics library. This version is based in part on Version 1.0, and in part on a different and independently created version of a System Dynamics library for Dymola/Modelica, a version that had been developed by Prof. Cellier and his students at the University of Arizona, and had been around in a much reduced form since 2001.
+* Version v1.0 (2002-04-09)
+  * `SystemDynamics 1.0` constituted the first official release of the SystemDynamics library. That version was created by Stefan Fabricius in 2002, at a time when Stefan worked as a Ph.D. student at ETH Zurich.
 
 
 
@@ -41,34 +40,6 @@ it can be redistributed and/or modified under the terms of the [Modelica License
 
 Corresponding Author: [Arnaud Dorthe](https://about.me/arnaud.dorthe)
 
-Other Main Author:
-
-[Prof. Fran&ccedil;ois Cellier](http://www.inf.ethz.ch/personal/fcellier/)
-
-[Dr. Stefan Fabricius](mailto:stefan.fabricius@promasim.ch)
-
-[Prof. Dennis L. Meadows](https://en.wikipedia.org/wiki/Dennis_Meadows)
-
-[Prof. Donella H. Meadows](http://donellameadows.org/)
-
-[Dr. Jorgen Randers](https://en.wikipedia.org/wiki/J%C3%B8rgen_Randers) 
-
-[Dr. William W. Behrens III](https://www.revisionenergy.com/staff/william-behrens-phd/) 
-
-[Dr Roger F. Naill](https://en.wikipedia.org/wiki/Roger_F._Naill) 
-
-[Prof. Jay W. Forester](https://en.wikipedia.org/wiki/Jay_Wright_Forrester) 
-
-[Alexander King](https://en.wikipedia.org/wiki/Alexander_King_(scientist)) 
-
-[Aurelio Peccei](https://en.wikipedia.org/wiki/Aurelio_Peccei)
-
-[Thomas Malthus](https://en.wikipedia.org/wiki/Thomas_Robert_Malthus)
-
-[Jesus of Nazareth](https://www.biblegateway.com/passage/?search=Revelation+1&version=NLV)
-
-[The Mayas](https://en.wikipedia.org/wiki/Maya_calendar)
+Other Main Author: [Prof. Fran&ccedil;ois Cellier](http://www.inf.ethz.ch/personal/fcellier/), [Dr. Stefan Fabricius](mailto:stefan.fabricius@promasim.ch), [Prof. Dennis L. Meadows](https://en.wikipedia.org/wiki/Dennis_Meadows), [Prof. Donella H. Meadows](http://donellameadows.org/), 
+[Dr. Jorgen Randers](https://en.wikipedia.org/wiki/J%C3%B8rgen_Randers), [Dr. William W. Behrens III](https://www.revisionenergy.com/staff/william-behrens-phd/), [Dr Roger F. Naill](https://en.wikipedia.org/wiki/Roger_F._Naill), [Prof. Jay W. Forester](https://en.wikipedia.org/wiki/Jay_Wright_Forrester), [Alexander King](https://en.wikipedia.org/wiki/Alexander_King_(scientist)), [Aurelio Peccei](https://en.wikipedia.org/wiki/Aurelio_Peccei), [Thomas Malthus](https://en.wikipedia.org/wiki/Thomas_Robert_Malthus), [Jesus of Nazareth](https://www.biblegateway.com/passage/?search=Revelation+1&version=NLV), [The Maya](https://en.wikipedia.org/wiki/Maya_calendar)
  
-
-
-
