@@ -1,6 +1,11 @@
-# Apocalypse Dynamics
-Free library for simulating the Apocalypse according to the world model of the "Limits to growth".
-This is an updated version of the [world models serie](https://en.wikipedia.org/wiki/World3) created by a [MIT](http://web.mit.edu/) group of researchers.
+# Apocalypse Dynamics 
+The Apocalypse Dynamics library is a model for computer simulation of interactions between population, industrial growth, food production and limits in the ecosystems of the earth. The initial model was produced and used by a Club of Rome study that produced the world 3 model and the book The Limits to Growth (1972). The creators of the model were Dennis Meadows, project manager, and a team of 16 researchers.
+
+The model was documented in the book Dynamics of Growth in a Finite World. It added new features to Jay W. Forrester's World2 model. Since World3 was originally created, it has had minor tweaks to get to the World3/91 model used in the book Beyond the Limits, later improved to get the World3/2000 model distributed by the Institute for Policy and Social Science Research and finally the World3/2004 model used in the book Limits to Growth: the 30 year update.
+
+World3 is one of several global models that have been generated throughout the world (Mesarovic/Pestel Model, Bariloche Model, MOIRA Model, SARU Model, FUGI Model) and is probably the model that generated the spark for all later models.
+
+[cf. Wikipedia](https://en.wikipedia.org/wiki/World3)
 
 ## Library description
 Using a methodology developed by pioneering [systems-scientist](https://en.wikipedia.org/wiki/Systems_science) [Jay Forrester](https://en.wikipedia.org/wiki/Jay_Wright_Forrester), and under the supervision of [Dennis Meadows](https://en.wikipedia.org/wiki/Dennis_Meadows) , a group of researchers at the [Massachusetts Institute of Technology](http://web.mit.edu/) produced the first Report to the [Club of Rome](https://www.clubofrome.org). Considered a classic in the [sustainability](https://en.wikipedia.org/wiki/Sustainability) movement, "[The Limits to Growth](http://www.donellameadows.org/wp-content/userfiles/Limits-to-Growth-digital-scan-version.pdf)" was the first study to question the viability of continued growth in the [human ecological footprint](https://www.footprintcalculator.org/).
