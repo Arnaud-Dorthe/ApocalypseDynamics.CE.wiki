@@ -1,7 +1,20 @@
-# Apocalypse Dynamics 
-The Apocalypse Dynamics library is a model for computer simulation of interactions between population, industrial growth, food production and limits in the ecosystems of the earth. The initial model was produced and used by a Club of Rome study that produced the world 3 model and the book The Limits to Growth (1972). The creators of the model were Dennis Meadows, project manager, and a team of 16 researchers.
+# Introduction
 
-The model was documented in the book Dynamics of Growth in a Finite World. It added new features to Jay W. Forrester's World2 model. Since World3 was originally created, it has had minor tweaks to get to the World3/91 model used in the book Beyond the Limits, later improved to get the World3/2000 model distributed by the Institute for Policy and Social Science Research and finally the World3/2004 model used in the book Limits to Growth: the 30 year update.
+Today, we know more about the universe than about our society. It's time to use the power of information to explore social and economic life on Earth and discover options for a sustainable future. Together, we can manage the challenges of the 21st century, combining the best of all knowledge.
+
+The Apocalypse Dynamics project is a multidisciplinary international scientific endeavor with focus on techno-socio-economic-environmental systems.
+
+The ultimate goal of the Apocalypse Dynamics software is to understand and manage complex, global, socially interactive systems, with a focus on sustainability and resilience. Revealing the hidden laws and processes underlying societies probably constitutes the most pressing scientific grand challenge of our century and is equally important for the development of novel robust, trustworthy and adaptive information and communication technologies (ICT), based on socially inspired paradigms.
+
+We think that integrating ICT, Complexity Science and the Social Sciences will create a paradigm shift, facilitating a symbiotic co-evolution of ICT and society. Data from our Apocalypse Dynamics system will be leveraged to develop models of techno-socio-economic-environmental systems. In turn, insights from these models will inform the development of a new generation of socially adaptive, self-organized ICT systems.
+
+The Apocalypse Dynamics project wants science to catch up with the speed at which new problems and opportunities are arising in our changing world as consequences of globalization, technological, demographic and environmental change, and make a contribution to strengthening our societies’ adaptiveness, resilience, and sustainability.
+The Apocalypse Dynamics project will do so by leveraging existing scientific models and combining these with the best established methods in areas like multi-scale computer modelling, social super-computing, large-scale data mining and participatory platforms.
+
+# World 3 Model 
+The World 3 model is a model for computer simulation of interactions between population, industrial growth, food production and limits in the ecosystems of the earth. The initial model was produced and used by a Club of Rome study that produced the world 3 model and the book "The Limits to Growth" (1972). The creators of the model were Dennis Meadows, project manager, and a team of 16 researchers.
+
+The model was documented in the book "Dynamics of Growth in a Finite World". It added new features to Jay W. Forrester's World2 model. Since World3 was originally created, it has had minor tweaks to get to the World3/91 model used in the book Beyond the Limits, later improved to get the World3/2000 model distributed by the Institute for Policy and Social Science Research and finally the World3/2004 model used in the book "Limits to Growth: the 30 year update".
 
 World3 is one of several global models that have been generated throughout the world (Mesarovic/Pestel Model, Bariloche Model, MOIRA Model, SARU Model, FUGI Model) and is probably the model that generated the spark for all later models.
 
