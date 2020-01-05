@@ -11,8 +11,8 @@ We think that integrating ICT, Complexity Science and the Social Sciences will c
 The Apocalypse Dynamics project wants science to catch up with the speed at which new problems and opportunities are arising in our changing world as consequences of globalization, technological, demographic and environmental change, and make a contribution to strengthening our societies’ adaptiveness, resilience, and sustainability.
 The Apocalypse Dynamics project will do so by leveraging existing scientific models and combining these with the best established methods in areas like multi-scale computer modelling, social super-computing, large-scale data mining and participatory platforms.
 
-# World 3 Model 
-Apocalypse is based on the famous  World 3 model; which is a model for computer simulation of interactions between population, industrial growth, food production and limits in the ecosystems of the earth. The initial model was produced and used by a Club of Rome study that produced the world 3 model and the book "The Limits to Growth" (1972). The creators of the model were Dennis Meadows, project manager, and a team of 16 researchers.
+# World dynamics Model 
+Apocalypse Dynamics is based on the famous  World 3 model; which is a model for computer simulation of interactions between population, industrial growth, food production and limits in the ecosystems of the earth. The initial model was produced and used by a Club of Rome study that produced the world 3 model and the book "The Limits to Growth" (1972). The creators of the model were Dennis Meadows, project manager, and a team of 16 researchers.
 
 The model was documented in the book "Dynamics of Growth in a Finite World". It added new features to Jay W. Forrester's World2 model. Since World3 was originally created, it has had minor tweaks to get to the World3/91 model used in the book Beyond the Limits, later improved to get the World3/2000 model distributed by the Institute for Policy and Social Science Research and finally the World3/2004 model used in the book "Limits to Growth: the 30 year update".
 
