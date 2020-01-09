@@ -1,6 +1,6 @@
 # Introduction
 
-Today, we know more about the universe than about our society. It's time to use the power of information to explore social and economic life on Earth and discover options for a sustainable future. Together, we can manage the challenges of the 21st century, combining the best of all knowledge.
+Today, we know more about the universe than about our society. It's time to use the power of information technology to explore social and economic life on Earth and discover options for a sustainable future. Together, we can manage the challenges of the 21st century, combining the best of all knowledge.
 
 The Apocalypse Dynamics project is a multidisciplinary international scientific endeavor with focus on techno-socio-economic-environmental systems.
 
