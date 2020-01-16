@@ -1,1 +1,1 @@
-[Become a patron](https://www.patreon.com/bePatron?u=29444754)
+[Become a sponsor](https://www.patreon.com/bePatron?u=29444754)
