@@ -1,1 +1,1 @@
-[Become a sponsor](https://paypal.me/ADorthe)
+[Get forgiveness](https://paypal.me/ADorthe)
