@@ -1,1 +1,1 @@
-[Get forgiveness](https://paypal.me/ADorthe)
+[Receive forgiveness for your sins](https://paypal.me/ADorthe)
