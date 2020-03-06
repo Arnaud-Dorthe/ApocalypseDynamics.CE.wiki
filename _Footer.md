@@ -1,1 +1,1 @@
-[Receive forgiveness for your sins](https://paypal.me/ADorthe)
+[© 2015-2020 Abak Consulting. All rights reserved.](https://sites.google.com/view/abak-consulting/home)
