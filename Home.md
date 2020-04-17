@@ -2,7 +2,13 @@
 
 Today, we know more about the universe than about our society. It's time to use the power of information technology to explore social and economic life on Earth and discover options for a sustainable future. Together, we can manage the challenges of the 21st century, combining the best of all knowledge.
 
-The Apocalypse Dynamics project is a multidisciplinary international scientific endeavor with focus on techno-socio-economic-environmental systems.
+**The Apocalypse Dynamics simulator is an Articial Intelligence program aimed at saving the world.**
+
+As a reminder, intelligence has been defined in many ways like the capacity for logic, understanding, learning, reasoning, planning, critical thinking, and problem-solving. More generally, it can be described as the ability to process information to achieve goals.
+Intelligence in machines is called artificial intelligence, which is commonly implemented in computer systems using programs and, sometimes, specialized hardware.
+
+
+Apocalypse Dynamics is developed though collective human intelligence thanks to open source softwares.
 
 The ultimate goal of the Apocalypse Dynamics software is to understand and manage complex, global, socially interactive systems, with a focus on sustainability and resilience. Revealing the hidden laws and processes underlying societies probably constitutes the most pressing scientific grand challenge of our century and is equally important for the development of novel robust, trustworthy and adaptive information and communication technologies (ICT), based on socially inspired paradigms.
 
