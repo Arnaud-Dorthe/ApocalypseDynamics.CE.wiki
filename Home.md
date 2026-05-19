@@ -1,4 +1,4 @@
-## Preface
+## Dynamics of Growth in a Finite World (Meadows et al., 1974) - Preface
 
 Most people acknowledge that the earth is finite. Yet the belief that continued material growth is possible and desirable remains an important influence on the majority of public and private decisions. Policy makers generally assume that growth will provide them tomorrow with the resources required to deal with today's problems. Promises that the poor will receive a share of the additional goods and services created by growth are widely substituted for any real effort to change social values or redistribute current income. Deficit spending, high interest rates, and the squandering of materials are all prevalent, and all are justified in part by the claim that more income, greater productivity, and increased resource reserves will inevitably be available in the future.
 
